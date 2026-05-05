@@ -1,0 +1,18 @@
+# Java / Spring Boot
+backend/target/
+*.log
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env

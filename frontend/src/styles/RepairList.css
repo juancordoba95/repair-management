@@ -1,0 +1,47 @@
+.repairs-container {
+  margin-top: 30px;
+}
+
+.repairs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.repairs-table th {
+  background: #343a40;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.repairs-table td {
+  padding: 12px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.repairs-table tr:hover {
+  background: #f8f9fa;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 8px;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.status-pendiente { background: #fff3cd; color: #856404; }
+.status-en_diagnostico { background: #d1ecf1; color: #0c5460; }
+.status-en_reparacion { background: #cce7ff; color: #004085; }
+.status-terminado { background: #d4edda; color: #155724; }
+.status-entregado { background: #e2e3e5; color: #383d41; }
+.status-cancelado { background: #f8d7da; color: #721c24; }
